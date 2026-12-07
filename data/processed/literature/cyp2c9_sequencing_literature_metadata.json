@@ -3,7 +3,7 @@
   "primary_database": "Europe PMC",
   "fallback_database": "PubMed E-utilities",
   "query": "CYP2C9 AND (sequencing OR \"next generation sequencing\" OR NGS OR Sanger OR pyrosequencing OR genotyping OR haplotype OR allele)",
-  "retrieved_at_utc": "2026-11-30T14:56:11Z",
+  "retrieved_at_utc": "2026-12-07T14:56:16Z",
   "records_returned": 1000,
   "records_after_deduplication": 1000,
   "deduplication_priority": "DOI, then PMID, then normalized title",
