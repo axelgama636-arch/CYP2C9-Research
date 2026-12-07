@@ -1,7 +1,7 @@
 {
   "database": "NCBI ClinVar",
   "query": "CYP2C9[gene]",
-  "retrieved_at_utc": "2026-11-30T15:55:59Z",
+  "retrieved_at_utc": "2026-12-07T15:59:01Z",
   "search_count": 104,
   "uids_requested": 104,
   "records_retrieved": 104,
@@ -47566,13 +47566,8 @@
           ],
           "allele_freq_set": [
             {
-              "source": "The Genome Aggregation Database (gnomAD), exomes",
-              "value": "0.00317",
-              "minor_allele": ""
-            },
-            {
-              "source": "The Genome Aggregation Database (gnomAD), exomes",
-              "value": "0.00359",
+              "source": "NHLBI Exome Sequencing Project (ESP) Exome Variant Server",
+              "value": "0.00769",
               "minor_allele": ""
             },
             {
@@ -47591,13 +47586,18 @@
               "minor_allele": ""
             },
             {
-              "source": "The Genome Aggregation Database (gnomAD)",
-              "value": "0.00738",
+              "source": "The Genome Aggregation Database (gnomAD), exomes",
+              "value": "0.00317",
               "minor_allele": ""
             },
             {
-              "source": "NHLBI Exome Sequencing Project (ESP) Exome Variant Server",
-              "value": "0.00769",
+              "source": "The Genome Aggregation Database (gnomAD), exomes",
+              "value": "0.00359",
+              "minor_allele": ""
+            },
+            {
+              "source": "The Genome Aggregation Database (gnomAD)",
+              "value": "0.00738",
               "minor_allele": ""
             },
             {
@@ -47638,19 +47638,19 @@
             "trait_xrefs": [
               {
                 "db_source": "MedGen",
-                "db_id": "C3661900"
+                "db_id": "CN169374"
               }
             ],
-            "trait_name": "not provided"
+            "trait_name": "not specified"
           },
           {
             "trait_xrefs": [
               {
                 "db_source": "MedGen",
-                "db_id": "CN169374"
+                "db_id": "C3661900"
               }
             ],
-            "trait_name": "not specified"
+            "trait_name": "not provided"
           },
           {
             "trait_xrefs": [
