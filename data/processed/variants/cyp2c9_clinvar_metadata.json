@@ -1,7 +1,7 @@
 {
   "database": "NCBI ClinVar",
   "query": "CYP2C9[gene]",
-  "retrieved_at_utc": "2026-12-07T15:59:01Z",
+  "retrieved_at_utc": "2026-12-14T16:31:16Z",
   "search_count": 104,
   "records_retrieved": 104,
   "csv_records": 104,
