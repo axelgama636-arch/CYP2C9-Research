@@ -1,7 +1,7 @@
 {
   "database": "NCBI ClinVar",
   "query": "CYP2C9[gene]",
-  "retrieved_at_utc": "2026-12-21T15:41:54Z",
+  "retrieved_at_utc": "2026-12-29T00:05:33Z",
   "search_count": 104,
   "uids_requested": 104,
   "records_retrieved": 104,
@@ -47498,10 +47498,6 @@
           "variation_xrefs": [
             {
               "db_source": "Genetic Testing Registry (GTR)",
-              "db_id": "GTR000613302"
-            },
-            {
-              "db_source": "Genetic Testing Registry (GTR)",
               "db_id": "GTR000613428"
             },
             {
@@ -47519,6 +47515,10 @@
             {
               "db_source": "Genetic Testing Registry (GTR)",
               "db_id": "GTR000569929"
+            },
+            {
+              "db_source": "Genetic Testing Registry (GTR)",
+              "db_id": "GTR000613302"
             }
           ],
           "variation_name": "CYP2C9*11",
@@ -47566,13 +47566,8 @@
           ],
           "allele_freq_set": [
             {
-              "source": "The Genome Aggregation Database (gnomAD), exomes",
-              "value": "0.00317",
-              "minor_allele": ""
-            },
-            {
-              "source": "The Genome Aggregation Database (gnomAD), exomes",
-              "value": "0.00359",
+              "source": "NHLBI Exome Sequencing Project (ESP) Exome Variant Server",
+              "value": "0.00769",
               "minor_allele": ""
             },
             {
@@ -47591,13 +47586,18 @@
               "minor_allele": ""
             },
             {
-              "source": "The Genome Aggregation Database (gnomAD)",
-              "value": "0.00738",
+              "source": "The Genome Aggregation Database (gnomAD), exomes",
+              "value": "0.00317",
               "minor_allele": ""
             },
             {
-              "source": "NHLBI Exome Sequencing Project (ESP) Exome Variant Server",
-              "value": "0.00769",
+              "source": "The Genome Aggregation Database (gnomAD), exomes",
+              "value": "0.00359",
+              "minor_allele": ""
+            },
+            {
+              "source": "The Genome Aggregation Database (gnomAD)",
+              "value": "0.00738",
               "minor_allele": ""
             },
             {
@@ -47621,10 +47621,10 @@
           "SCV006337555"
         ],
         "rcv": [
+          "RCV000787934",
           "RCV000788104",
           "RCV000788098",
           "RCV000835752",
-          "RCV000787934",
           "RCV005646939"
         ]
       },
@@ -47634,15 +47634,6 @@
         "review_status": "criteria provided, multiple submitters, no conflicts",
         "fda_recognized_database": "",
         "trait_set": [
-          {
-            "trait_xrefs": [
-              {
-                "db_source": "MedGen",
-                "db_id": "CN169374"
-              }
-            ],
-            "trait_name": "not specified"
-          },
           {
             "trait_xrefs": [
               {
@@ -47660,6 +47651,15 @@
               }
             ],
             "trait_name": "Lesinurad response"
+          },
+          {
+            "trait_xrefs": [
+              {
+                "db_source": "MedGen",
+                "db_id": "CN169374"
+              }
+            ],
+            "trait_name": "not specified"
           },
           {
             "trait_xrefs": [
